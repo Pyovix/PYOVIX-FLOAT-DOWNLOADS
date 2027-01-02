@@ -8,23 +8,19 @@ Official PYOVIX FLOAT Android app downloads and updates.
 
 ---
 
-### About the App
+## About the App
 
 PYOVIX FLOAT is an Android floating tools application designed to help mobile content creators and speedrunners.
 
-### Downloads
+## Downloads
 
-Download the latest version of PYOVIX FLOAT from the Releases section.
+[Download Latest Version](https://github.com/Pyovix/PYOVIX-FLOAT-DOWNLOADS/releases/latest)
 
-[**Download Latest Version**](https://github.com/Pyovix/PYOVIX-FLOAT-DOWNLOADS/releases/latest)
-
-### Support & Feedback
-
-Found a bug or have a suggestion?
+## Support & Feedback
 
 Join our Discord server and open a ticket:
 
-[**Join PYOVIX Discord**](https://discord.gg/A5deXmtfFC)
+[Join PYOVIX Discord](https://discord.gg/A5deXmtfFC)
 
 ---
 
